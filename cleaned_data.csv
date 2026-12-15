@@ -1,0 +1,297 @@
+Record_ID,Product_ID,Product_Name,Category,Reporting_Stream,Previous_Price,Current_Price,Reporting_Date,Region,Data_Quality_Status
+REC-001,PRD-101,Wireless Optical Mouse,Electronics,Stream A,24.14,27.34,2026-11-03,North,Valid
+REC-002,PRD-102,USB-C Multiport Hub,Electronics,Stream A,38.76,41.41,2026-11-09,East,Valid
+REC-003,PRD-103,Bluetooth Portable Speaker,Electronics,Stream B,57.00,60.30,2026-10-19,South,Valid
+REC-004,PRD-104,Mechanical Keyboard TKL,Electronics,Stream B,92.79,98.68,2026-10-23,South,Valid
+REC-005,PRD-105,27-Inch 4K IPS Monitor,Electronics,Stream C,272.47,260.27,2026-10-01,North,Valid
+REC-006,PRD-106,Noise-Canceling Headphones,Electronics,Stream B,181.14,181.14,2026-10-12,East,Valid
+REC-007,PRD-107,Portable SSD 1TB,Electronics,Stream A,91.27,91.27,2026-10-15,North,Valid
+REC-008,PRD-108,Full HD 1080p Webcam,Electronics,Stream A,49.46,51.94,2026-10-30,West,Valid
+REC-009,PRD-109,LED Smart Desk Lamp,Electronics,Stream B,33.15,28.51,2026-10-04,North,Valid
+REC-010,PRD-110,Power Bank 20000mAh,Electronics,Stream A,44.64,48.30,2026-10-14,North,Valid
+REC-011,PRD-201,Stainless Electric Kettle,Home & Kitchen,Stream C,42.61,42.61,2026-10-16,West,Valid
+REC-012,PRD-202,Digital Air Fryer 4L,Home & Kitchen,Stream A,101.64,115.12,2026-10-30,South,Valid
+REC-013,PRD-203,Ceramic Coffee Mug Set (4pc),Home & Kitchen,Stream C,,27.93,2026-10-31,South,Missing Price
+REC-014,PRD-204,8-Inch Chef Knife,Home & Kitchen,Stream A,54.89,58.34,2026-11-11,East,Valid
+REC-015,PRD-205,Cast Iron Skillet 12-Inch,Home & Kitchen,Stream A,44.74,41.28,2026-10-05,South,Valid
+REC-016,PRD-206,Glass Meal Prep Containers (10pc),Home & Kitchen,Stream C,36.65,37.68,2026-10-23,West,Valid
+REC-017,PRD-207,Countertop High-Speed Blender,Home & Kitchen,Stream B,143.04,129.41,2026-10-16,North,Valid
+REC-018,PRD-208,Bamboo Cutting Board Set,Home & Kitchen,Stream A,28.84,25.99,2026-10-25,East,Valid
+REC-019,PRD-209,Vacuum Insulated Travel Flask,Home & Kitchen,Stream C,27.71,29.21,2026-11-08,East,Valid
+REC-020,PRD-210,Programmable Drip Coffee Maker,Home & Kitchen,Stream A,82.71,82.71,2026-10-10,East,Valid
+REC-021,PRD-301,Ergonomic Mesh Desk Chair,Office Supplies,Stream C,248.00,254.02,2026-11-05,South,Valid
+REC-022,PRD-302,Anti-Fatigue Standing Mat,Office Supplies,Stream A,47.93,45.93,2026-10-19,East,Valid
+REC-023,PRD-303,A4 Copy Paper Case (5 Reams),Office Supplies,Stream B,37.23,31.77,2026-10-04,North,Valid
+REC-024,PRD-304,Gel Ink Pen Pack (12ct),Office Supplies,Stream B,13.94,13.94,2026-10-20,East,Valid
+REC-025,PRD-105,27-Inch 4K IPS Monitor,Electronics,Stream A,280.00,392.00,2026-10-18,East,Valid
+REC-026,PRD-305,Dual Monitor Desk Mount,Office Supplies,Stream B,67.90,76.70,2026-10-19,East,Valid
+REC-027,PRD-306,Magnetic Whiteboard 36x24,Office Supplies,Stream A,56.56,59.25,2026-10-11,North,Valid
+REC-028,PRD-307,Desktop Mesh File Organizer,Office Supplies,Stream C,23.08,24.66,2026-10-13,East,Valid
+REC-029,PRD-308,Thermal Label Maker,Office Supplies,Stream C,43.10,46.58,2026-10-16,North,Valid
+REC-030,PRD-309,Heavy-Duty Office Stapler,Office Supplies,Stream A,19.90,18.22,2026-10-25,North,Valid
+REC-031,PRD-310,Hardcover Ruled Notebook A5,Office Supplies,Stream B,16.47,14.69,2026-11-07,East,Valid
+REC-032,PRD-401,Lightweight Running Sneakers,Apparel & Footwear,Stream A,90.28,96.47,2026-11-09,North,Valid
+REC-033,PRD-402,Combed Cotton Crew T-Shirt,Apparel & Footwear,Stream A,20.87,23.17,2026-10-14,South,Valid
+REC-034,PRD-403,Waterproof Hooded Rain Jacket,Apparel & Footwear,Stream B,90.01,84.45,2026-10-31,East,Valid
+REC-035,PRD-404,Stretch Denim Work Jeans,Apparel & Footwear,Stream C,61.83,65.95,2026-10-11,North,Valid
+REC-036,PRD-405,Merino Wool Hiking Socks (3pk),Apparel & Footwear,Stream A,28.26,25.61,2026-10-08,North,Valid
+REC-037,PRD-406,Fleece Full-Zip Hoodie,Apparel & Footwear,Stream C,52.49,52.49,2026-10-24,South,Valid
+REC-038,PRD-407,Heavy Canvas Utility Tote,Apparel & Footwear,Stream B,31.81,35.53,2026-10-12,North,Valid
+REC-039,PRD-408,Quick-Dry Training Shorts,Apparel & Footwear,Stream A,0.00,37.59,2026-10-25,West,Invalid Price
+REC-040,PRD-409,Full-Grain Leather Belt,Apparel & Footwear,Stream C,39.15,42.65,2026-10-25,South,Valid
+REC-041,PRD-410,Twill Structured Baseball Cap,Apparel & Footwear,Stream C,18.83,20.31,2026-11-04,East,Valid
+REC-042,PRD-501,Non-Slip Yoga Mat 6mm,Sports & Outdoors,Stream C,33.18,31.53,2026-10-16,North,Valid
+REC-043,PRD-502,Adjustable Dumbbell Pair (25lb),Sports & Outdoors,Stream A,125.87,136.53,2026-10-26,North,Valid
+REC-044,PRD-503,Wide-Mouth Hydration Bottle 32oz,Sports & Outdoors,Stream A,24.19,26.05,2026-11-13,West,Valid
+REC-045,PRD-504,Rechargeable LED Camping Lantern,Sports & Outdoors,Stream A,36.52,39.23,2026-10-03,East,Valid
+REC-046,PRD-505,Fabric Resistance Bands (5pc),Sports & Outdoors,Stream B,24.60,23.43,2026-11-06,North,Valid
+REC-047,PRD-506,Carbon Trekking Poles (Pair),Sports & Outdoors,Stream C,72.33,74.98,2026-10-30,North,Valid
+REC-048,PRD-507,High-Density Foam Roller 18-Inch,Sports & Outdoors,Stream B,26.93,26.93,2026-10-01,South,Valid
+REC-049,PRD-508,Ventilated Adult Bike Helmet,Sports & Outdoors,Stream B,62.16,62.16,2026-10-10,North,Valid
+REC-050,PRD-509,Water-Resistant Daypack 25L,Sports & Outdoors,Stream C,69.13,69.13,2026-10-03,West,Valid
+REC-051,PRD-510,Weighted Speed Jump Rope,Sports & Outdoors,Stream B,18.06,15.66,2026-11-07,North,Valid
+REC-052,PRD-101,Wireless Optical Mouse,Electronics,Stream C,24.07,22.83,2026-11-06,East,Valid
+REC-053,PRD-102,USB-C Multiport Hub,Electronics,Stream B,39.40,41.69,2026-10-10,South,Valid
+REC-054,PRD-103,Bluetooth Portable Speaker,Electronics,Stream A,62.62,60.40,2026-11-12,North,Valid
+REC-055,PRD-104,Mechanical Keyboard TKL,Electronics,Stream B,88.98,84.56,2026-11-02,East,Valid
+REC-056,PRD-105,27-Inch 4K IPS Monitor,Electronics,Stream C,267.44,267.44,2026-10-26,West,Valid
+REC-057,PRD-106,Noise-Canceling Headphones,Electronics,Stream A,171.71,184.13,2026-11-12,South,Valid
+REC-058,PRD-107,Portable SSD 1TB,Electronics,Stream A,95.83,95.83,2026-10-23,South,Valid
+REC-059,PRD-108,Full HD 1080p Webcam,Electronics,Stream B,48.39,43.70,2026-10-02,North,Valid
+REC-060,PRD-109,LED Smart Desk Lamp,Electronics,Stream C,33.40,34.38,2026-10-31,South,Valid
+REC-061,PRD-110,Power Bank 20000mAh,Electronics,Stream B,44.88,38.90,2026-10-04,North,Valid
+REC-062,PRD-201,Stainless Electric Kettle,Home & Kitchen,Stream A,41.61,40.54,2026-11-10,West,Valid
+REC-063,PRD-202,Digital Air Fryer 4L,Home & Kitchen,Stream B,96.24,92.17,2026-10-15,East,Valid
+REC-064,PRD-203,Ceramic Coffee Mug Set (4pc),Home & Kitchen,Stream A,27.93,31.12,2026-10-11,South,Valid
+REC-065,PRD-204,8-Inch Chef Knife,Home & Kitchen,Stream A,52.85,55.21,2026-10-19,East,Valid
+REC-066,PRD-205,Cast Iron Skillet 12-Inch,Home & Kitchen,Stream A,45.71,51.89,2026-10-06,South,Valid
+REC-067,PRD-206,Glass Meal Prep Containers (10pc),Home & Kitchen,Stream C,35.06,32.26,2026-11-03,South,Valid
+REC-068,PRD-207,Countertop High-Speed Blender,Home & Kitchen,Stream C,,146.90,2026-11-05,West,Missing Price
+REC-069,PRD-208,Bamboo Cutting Board Set,Home & Kitchen,Stream B,30.69,26.85,2026-11-05,West,Valid
+REC-070,PRD-209,Vacuum Insulated Travel Flask,Home & Kitchen,Stream C,25.27,26.45,2026-10-29,West,Valid
+REC-071,PRD-210,Programmable Drip Coffee Maker,Home & Kitchen,Stream C,80.95,75.15,2026-11-14,West,Valid
+REC-072,PRD-301,Ergonomic Mesh Desk Chair,Office Supplies,Stream B,228.24,228.24,2026-10-18,South,Valid
+REC-073,PRD-302,Anti-Fatigue Standing Mat,Office Supplies,Stream C,45.86,48.42,2026-11-05,West,Valid
+REC-074,PRD-303,A4 Copy Paper Case (5 Reams),Office Supplies,Stream A,39.04,37.69,2026-11-11,South,Valid
+REC-075,PRD-304,Gel Ink Pen Pack (12ct),Office Supplies,Stream C,14.59,14.59,2026-11-12,West,Valid
+REC-076,PRD-305,Dual Monitor Desk Mount,Office Supplies,Stream A,67.70,61.74,2026-11-09,West,Valid
+REC-077,PRD-306,Magnetic Whiteboard 36x24,Office Supplies,Stream C,54.99,54.99,2026-10-10,North,Valid
+REC-078,PRD-307,Desktop Mesh File Organizer,Office Supplies,Stream A,21.33,20.49,2026-10-14,East,Valid
+REC-079,PRD-308,Thermal Label Maker,Office Supplies,Stream A,43.35,49.01,2026-11-05,East,Valid
+REC-080,PRD-309,Heavy-Duty Office Stapler,Office Supplies,Stream A,19.19,20.90,2026-11-04,West,Valid
+REC-081,PRD-310,Hardcover Ruled Notebook A5,Office Supplies,Stream B,15.62,17.69,2026-10-31,West,Valid
+REC-082,PRD-401,Lightweight Running Sneakers,Apparel & Footwear,Stream A,85.53,85.53,2026-10-04,North,Valid
+REC-083,PRD-402,Combed Cotton Crew T-Shirt,Apparel & Footwear,Stream C,21.09,22.47,2026-11-11,West,Valid
+REC-084,PRD-403,Waterproof Hooded Rain Jacket,Apparel & Footwear,Stream C,96.34,98.99,2026-10-16,North,Valid
+REC-085,PRD-404,Stretch Denim Work Jeans,Apparel & Footwear,Stream C,64.83,67.25,2026-11-12,East,Valid
+REC-086,PRD-405,Merino Wool Hiking Socks (3pk),Apparel & Footwear,Stream C,25.88,27.98,2026-10-03,East,Valid
+REC-087,PRD-406,Fleece Full-Zip Hoodie,Apparel & Footwear,Stream A,54.50,62.04,2026-10-06,West,Valid
+REC-088,PRD-407,Heavy Canvas Utility Tote,Apparel & Footwear,Stream C,31.64,31.64,2026-10-26,North,Valid
+REC-089,PRD-301,Ergonomic Mesh Desk Chair,Office Supplies,Stream B,240.00,144.00,2026-10-25,West,Valid
+REC-090,PRD-408,Quick-Dry Training Shorts,Apparel & Footwear,Stream C,33.52,33.52,2026-10-08,South,Valid
+REC-091,PRD-409,Full-Grain Leather Belt,Apparel & Footwear,Stream A,37.76,41.61,2026-10-01,South,Valid
+REC-092,PRD-410,Twill Structured Baseball Cap,Apparel & Footwear,Stream A,19.55,22.27,2026-11-04,West,Valid
+REC-093,PRD-501,Non-Slip Yoga Mat 6mm,Sports & Outdoors,Stream A,32.64,34.02,2026-11-12,North,Valid
+REC-094,PRD-502,Adjustable Dumbbell Pair (25lb),Sports & Outdoors,Stream B,126.18,146.02,2026-10-09,East,Valid
+REC-095,PRD-503,Wide-Mouth Hydration Bottle 32oz,Sports & Outdoors,Stream B,24.26,25.77,2026-10-19,North,Valid
+REC-096,PRD-504,Rechargeable LED Camping Lantern,Sports & Outdoors,Stream C,35.93,38.36,2026-10-03,West,Valid
+REC-097,PRD-505,Fabric Resistance Bands (5pc),Sports & Outdoors,Stream A,25.11,27.35,2026-10-21,South,Valid
+REC-098,PRD-506,Carbon Trekking Poles (Pair),Sports & Outdoors,Stream B,72.27,83.83,2026-10-02,North,Valid
+REC-099,PRD-507,High-Density Foam Roller 18-Inch,Sports & Outdoors,Stream B,25.69,29.78,2026-11-13,East,Valid
+REC-100,PRD-508,Ventilated Adult Bike Helmet,Sports & Outdoors,Stream C,65.46,65.46,2026-10-08,North,Valid
+REC-101,PRD-509,Water-Resistant Daypack 25L,Sports & Outdoors,Stream B,68.43,59.10,2026-11-03,South,Valid
+REC-102,PRD-510,Weighted Speed Jump Rope,Sports & Outdoors,Stream B,18.44,15.80,2026-10-09,South,Valid
+REC-103,PRD-201,Stainless Electric Kettle,Home & Kitchen,Stream A,42.00,44.10,2026-11-10,South,Valid
+REC-104,PRD-102,USB-C Multiport Hub,Electronics,Stream B,39.24,39.24,2026-10-22,West,Valid
+REC-105,PRD-103,Bluetooth Portable Speaker,Electronics,Stream C,57.43,62.19,2026-10-03,East,Valid
+REC-106,PRD-104,Mechanical Keyboard TKL,Electronics,Stream C,88.97,88.97,2026-10-01,West,Valid
+REC-107,PRD-105,27-Inch 4K IPS Monitor,Electronics,Stream B,291.23,307.26,2026-10-18,North,Valid
+REC-108,PRD-106,Noise-Canceling Headphones,Electronics,Stream A,186.38,202.09,2026-10-05,West,Valid
+REC-109,PRD-107,Portable SSD 1TB,Electronics,Stream C,98.57,106.06,2026-10-21,East,Valid
+REC-110,PRD-108,Full HD 1080p Webcam,Electronics,Stream B,48.09,42.00,2026-10-16,South,Valid
+REC-111,PRD-109,LED Smart Desk Lamp,Electronics,Stream A,34.20,32.12,2026-10-04,North,Valid
+REC-112,PRD-110,Power Bank 20000mAh,Electronics,Stream C,43.50,43.50,2026-11-03,West,Valid
+REC-113,PRD-201,Stainless Electric Kettle,Home & Kitchen,Stream A,40.00,40.00,2026-10-07,North,Valid
+REC-114,PRD-202,Digital Air Fryer 4L,Home & Kitchen,Stream C,94.42,94.42,2026-10-11,East,Valid
+REC-115,PRD-203,Ceramic Coffee Mug Set (4pc),Home & Kitchen,Stream A,27.37,30.10,2026-10-04,South,Valid
+REC-116,PRD-204,8-Inch Chef Knife,Home & Kitchen,Stream A,52.64,57.82,2026-10-05,North,Valid
+REC-117,PRD-205,Cast Iron Skillet 12-Inch,Home & Kitchen,Stream C,44.71,45.79,2026-10-27,North,Valid
+REC-118,PRD-206,Glass Meal Prep Containers (10pc),Home & Kitchen,Stream C,36.37,37.56,2026-10-20,West,Valid
+REC-119,PRD-207,Countertop High-Speed Blender,Home & Kitchen,Stream B,157.44,157.44,2026-10-20,East,Valid
+REC-120,PRD-208,Bamboo Cutting Board Set,Home & Kitchen,Stream C,30.19,31.16,2026-11-14,East,Valid
+REC-121,PRD-209,Vacuum Insulated Travel Flask,Home & Kitchen,Stream C,25.67,27.47,2026-11-04,South,Valid
+REC-122,PRD-210,Programmable Drip Coffee Maker,Home & Kitchen,Stream B,78.34,71.42,2026-10-05,South,Valid
+REC-123,PRD-301,Ergonomic Mesh Desk Chair,Office Supplies,Stream B,228.43,238.38,2026-11-10,South,Valid
+REC-124,PRD-302,Anti-Fatigue Standing Mat,Office Supplies,Stream C,47.81,49.22,2026-10-21,East,Valid
+REC-125,PRD-303,A4 Copy Paper Case (5 Reams),Office Supplies,Stream B,37.18,34.75,2026-11-03,West,Valid
+REC-126,PRD-304,Gel Ink Pen Pack (12ct),Office Supplies,Stream B,14.00,11.81,2026-10-27,West,Valid
+REC-127,PRD-305,Dual Monitor Desk Mount,Office Supplies,Stream B,69.03,75.71,2026-10-10,East,Valid
+REC-128,PRD-306,Magnetic Whiteboard 36x24,Office Supplies,Stream B,54.42,63.00,2026-10-18,West,Valid
+REC-129,PRD-307,Desktop Mesh File Organizer,Office Supplies,Stream B,22.46,20.90,2026-10-30,West,Valid
+REC-130,PRD-308,Thermal Label Maker,Office Supplies,Stream B,42.82,39.67,2026-11-09,North,Valid
+REC-131,PRD-309,Heavy-Duty Office Stapler,Office Supplies,Stream C,19.59,20.05,2026-11-10,East,Valid
+REC-132,PRD-310,Hardcover Ruled Notebook A5,Office Supplies,Stream A,15.60,,2026-10-11,West,Missing Price
+REC-133,PRD-401,Lightweight Running Sneakers,Apparel & Footwear,Stream A,89.44,89.44,2026-10-03,North,Valid
+REC-134,PRD-402,Combed Cotton Crew T-Shirt,Apparel & Footwear,Stream B,21.19,20.30,2026-10-04,West,Valid
+REC-135,PRD-403,Waterproof Hooded Rain Jacket,Apparel & Footwear,Stream B,96.70,105.57,2026-10-23,South,Valid
+REC-136,PRD-404,Stretch Denim Work Jeans,Apparel & Footwear,Stream A,62.29,68.77,2026-10-27,North,Valid
+REC-137,PRD-405,Merino Wool Hiking Socks (3pk),Apparel & Footwear,Stream B,27.07,24.81,2026-10-19,North,Valid
+REC-138,PRD-406,Fleece Full-Zip Hoodie,Apparel & Footwear,Stream B,49.72,45.23,2026-10-30,West,Valid
+REC-139,PRD-407,Heavy Canvas Utility Tote,Apparel & Footwear,Stream A,30.99,34.78,2026-11-03,South,Valid
+REC-140,PRD-408,Quick-Dry Training Shorts,Apparel & Footwear,Stream B,32.36,31.05,2026-10-29,East,Valid
+REC-141,PRD-409,Full-Grain Leather Belt,Apparel & Footwear,Stream B,38.63,33.31,2026-11-07,North,Valid
+REC-142,PRD-410,Twill Structured Baseball Cap,Apparel & Footwear,Stream A,18.15,18.86,2026-11-09,West,Valid
+REC-143,PRD-207,Countertop High-Speed Blender,Home & Kitchen,Stream C,150.00,225.00,2026-11-02,North,Valid
+REC-144,PRD-501,Non-Slip Yoga Mat 6mm,Sports & Outdoors,Stream A,31.90,34.07,2026-11-13,East,Valid
+REC-145,PRD-502,Adjustable Dumbbell Pair (25lb),Sports & Outdoors,Stream B,130.45,120.99,2026-10-08,North,Valid
+REC-146,PRD-503,Wide-Mouth Hydration Bottle 32oz,Sports & Outdoors,Stream C,23.86,23.86,2026-10-29,East,Valid
+REC-147,PRD-504,Rechargeable LED Camping Lantern,Sports & Outdoors,Stream C,38.38,41.77,2026-10-01,South,Valid
+REC-148,PRD-505,Fabric Resistance Bands (5pc),Sports & Outdoors,Stream A,25.03,28.25,2026-11-12,North,Valid
+REC-149,PRD-506,Carbon Trekking Poles (Pair),Sports & Outdoors,Stream B,76.46,64.85,2026-10-14,North,Valid
+REC-150,PRD-201,Stainless Electric Kettle,Home & Kitchen,Stream B,42.00,44.10,2026-10-26,West,Valid
+REC-151,PRD-508,Ventilated Adult Bike Helmet,Sports & Outdoors,Stream A,65.66,69.47,2026-10-07,South,Valid
+REC-152,PRD-509,Water-Resistant Daypack 25L,Sports & Outdoors,Stream C,67.19,67.19,2026-11-13,North,Valid
+REC-153,PRD-510,Weighted Speed Jump Rope,Sports & Outdoors,Stream A,19.30,19.30,2026-11-13,West,Valid
+REC-154,PRD-101,Wireless Optical Mouse,Electronics,Stream A,24.59,26.92,2026-10-10,South,Valid
+REC-155,PRD-102,USB-C Multiport Hub,Electronics,Stream C,41.52,44.79,2026-11-05,East,Valid
+REC-156,PRD-103,Bluetooth Portable Speaker,Electronics,Stream A,62.38,62.38,2026-10-25,East,Valid
+REC-157,PRD-104,Mechanical Keyboard TKL,Electronics,Stream C,88.03,88.03,2026-10-11,West,Valid
+REC-158,PRD-105,27-Inch 4K IPS Monitor,Electronics,Stream C,267.19,267.19,2026-11-04,East,Valid
+REC-159,PRD-106,Noise-Canceling Headphones,Electronics,Stream A,173.79,184.30,2026-10-04,South,Valid
+REC-160,PRD-107,Portable SSD 1TB,Electronics,Stream C,93.88,93.88,2026-10-24,South,Valid
+REC-161,PRD-111,4K Video Conferencing Kit,Electronics,Stream A,1050.00,1085.00,2026-10-18,North,Valid
+REC-162,PRD-109,LED Smart Desk Lamp,Electronics,Stream B,34.50,31.42,2026-11-02,West,Valid
+REC-163,PRD-110,Power Bank 20000mAh,Electronics,Stream B,46.09,39.31,2026-11-11,South,Valid
+REC-164,PRD-201,Stainless Electric Kettle,Home & Kitchen,Stream A,41.40,41.40,2026-10-05,North,Valid
+REC-165,PRD-202,Digital Air Fryer 4L,Home & Kitchen,Stream C,100.22,100.22,2026-10-02,North,Valid
+REC-166,PRD-203,Ceramic Coffee Mug Set (4pc),Home & Kitchen,Stream B,28.65,28.65,2026-11-01,West,Valid
+REC-167,PRD-204,8-Inch Chef Knife,Home & Kitchen,Stream C,52.06,52.06,2026-10-10,West,Valid
+REC-168,PRD-205,Cast Iron Skillet 12-Inch,Home & Kitchen,Stream A,45.56,49.74,2026-10-09,South,Valid
+REC-169,PRD-206,Glass Meal Prep Containers (10pc),Home & Kitchen,Stream B,34.38,34.38,2026-10-14,North,Valid
+REC-170,PRD-207,Countertop High-Speed Blender,Home & Kitchen,Stream A,142.91,153.51,2026-10-29,South,Valid
+REC-171,PRD-208,Bamboo Cutting Board Set,Home & Kitchen,Stream A,28.85,29.95,2026-11-13,South,Valid
+REC-172,PRD-209,Vacuum Insulated Travel Flask,Home & Kitchen,Stream B,25.46,27.76,2026-10-09,North,Valid
+REC-173,PRD-210,Programmable Drip Coffee Maker,Home & Kitchen,Stream A,79.70,79.70,2026-11-06,East,Valid
+REC-174,PRD-301,Ergonomic Mesh Desk Chair,Office Supplies,Stream B,248.39,275.58,2026-11-12,West,Valid
+REC-175,PRD-302,Anti-Fatigue Standing Mat,Office Supplies,Stream B,46.40,50.49,2026-10-08,East,Valid
+REC-176,PRD-303,A4 Copy Paper Case (5 Reams),Office Supplies,Stream B,37.64,35.67,2026-10-19,East,Valid
+REC-177,PRD-304,Gel Ink Pen Pack (12ct),Office Supplies,Stream A,14.01,13.05,2026-10-31,South,Valid
+REC-178,PRD-305,Dual Monitor Desk Mount,Office Supplies,Stream A,68.97,68.97,2026-10-29,North,Valid
+REC-179,PRD-306,Magnetic Whiteboard 36x24,Office Supplies,Stream B,52.71,52.71,2026-10-27,South,Valid
+REC-180,PRD-307,Desktop Mesh File Organizer,Office Supplies,Stream B,21.21,22.09,2026-10-06,West,Valid
+REC-181,PRD-308,Thermal Label Maker,Office Supplies,Stream C,43.21,43.21,2026-10-20,East,Valid
+REC-182,PRD-309,Heavy-Duty Office Stapler,Office Supplies,Stream B,19.76,20.95,2026-10-22,North,Valid
+REC-183,PRD-310,Hardcover Ruled Notebook A5,Office Supplies,Stream A,15.48,16.99,2026-10-19,West,Valid
+REC-184,PRD-401,Lightweight Running Sneakers,Apparel & Footwear,Stream C,85.77,79.16,2026-10-12,East,Valid
+REC-185,PRD-402,Combed Cotton Crew T-Shirt,Apparel & Footwear,Stream C,21.18,21.18,2026-11-05,East,Valid
+REC-186,PRD-403,Waterproof Hooded Rain Jacket,Apparel & Footwear,Stream B,89.55,95.69,2026-11-14,South,Valid
+REC-187,PRD-404,Stretch Denim Work Jeans,Apparel & Footwear,Stream A,62.10,70.19,2026-10-28,South,Valid
+REC-188,PRD-405,Merino Wool Hiking Socks (3pk),Apparel & Footwear,Stream C,26.40,26.40,2026-10-30,West,Valid
+REC-189,PRD-406,Fleece Full-Zip Hoodie,Apparel & Footwear,Stream B,50.90,50.90,2026-10-08,East,Valid
+REC-190,PRD-407,Heavy Canvas Utility Tote,Apparel & Footwear,Stream B,30.60,30.60,2026-10-26,West,Valid
+REC-191,PRD-408,Quick-Dry Training Shorts,Apparel & Footwear,Stream C,0.00,36.02,2026-11-11,East,Invalid Price
+REC-192,PRD-409,Full-Grain Leather Belt,Apparel & Footwear,Stream B,39.70,44.70,2026-10-05,East,Valid
+REC-193,PRD-410,Twill Structured Baseball Cap,Apparel & Footwear,Stream C,18.63,19.51,2026-10-06,West,Valid
+REC-194,PRD-501,Non-Slip Yoga Mat 6mm,Sports & Outdoors,Stream B,32.77,34.98,2026-10-09,East,Valid
+REC-195,PRD-502,Adjustable Dumbbell Pair (25lb),Sports & Outdoors,Stream C,123.64,118.14,2026-10-31,South,Valid
+REC-196,PRD-503,Wide-Mouth Hydration Bottle 32oz,Sports & Outdoors,Stream C,24.65,26.04,2026-10-22,North,Valid
+REC-197,PRD-504,Rechargeable LED Camping Lantern,Sports & Outdoors,Stream A,36.02,36.02,2026-10-06,North,Valid
+REC-198,PRD-505,Fabric Resistance Bands (5pc),Sports & Outdoors,Stream B,26.07,27.13,2026-10-11,North,Valid
+REC-199,PRD-301,Ergonomic Mesh Desk Chair,Office Supplies,Stream B,240.00,252.00,2026-10-22,West,Valid
+REC-200,PRD-507,High-Density Foam Roller 18-Inch,Sports & Outdoors,Stream C,27.21,28.27,2026-10-15,East,Valid
+REC-201,PRD-508,Ventilated Adult Bike Helmet,Sports & Outdoors,Stream B,66.24,62.48,2026-10-09,West,Valid
+REC-202,PRD-509,Water-Resistant Daypack 25L,Sports & Outdoors,Stream B,71.06,71.06,2026-10-28,East,Valid
+REC-203,PRD-510,Weighted Speed Jump Rope,Sports & Outdoors,Stream C,19.42,18.04,2026-10-26,West,Valid
+REC-204,PRD-101,Wireless Optical Mouse,Electronics,Stream A,26.00,24.84,2026-10-30,North,Valid
+REC-205,PRD-102,USB-C Multiport Hub,Electronics,Stream A,41.69,42.97,2026-10-28,East,Valid
+REC-206,PRD-106,Noise-Canceling Headphones,Electronics,Stream B,180.00,117.00,2026-11-06,South,Valid
+REC-207,PRD-103,Bluetooth Portable Speaker,Electronics,Stream C,60.30,60.30,2026-10-07,East,Valid
+REC-208,PRD-104,Mechanical Keyboard TKL,Electronics,Stream C,87.68,87.68,2026-11-09,North,Valid
+REC-209,PRD-105,27-Inch 4K IPS Monitor,Electronics,Stream C,269.58,269.58,2026-11-12,South,Valid
+REC-210,PRD-106,Noise-Canceling Headphones,Electronics,Stream B,172.24,172.24,2026-10-27,East,Valid
+REC-211,PRD-107,Portable SSD 1TB,Electronics,Stream A,92.46,89.28,2026-11-10,West,Valid
+REC-212,PRD-108,Full HD 1080p Webcam,Electronics,Stream C,51.76,51.76,2026-11-03,East,Valid
+REC-213,PRD-109,LED Smart Desk Lamp,Electronics,Stream C,33.61,33.61,2026-11-05,East,Valid
+REC-214,PRD-110,Power Bank 20000mAh,Electronics,Stream A,44.97,41.46,2026-10-25,North,Valid
+REC-215,PRD-201,Stainless Electric Kettle,Home & Kitchen,Stream B,41.51,44.87,2026-11-09,South,Valid
+REC-216,PRD-202,Digital Air Fryer 4L,Home & Kitchen,Stream C,103.46,103.46,2026-10-19,East,Valid
+REC-217,PRD-203,Ceramic Coffee Mug Set (4pc),Home & Kitchen,Stream A,27.77,27.77,2026-10-12,East,Valid
+REC-218,PRD-204,8-Inch Chef Knife,Home & Kitchen,Stream A,51.37,55.44,2026-11-07,North,Valid
+REC-219,PRD-205,Cast Iron Skillet 12-Inch,Home & Kitchen,Stream C,46.97,,2026-10-10,West,Missing Price
+REC-220,PRD-206,Glass Meal Prep Containers (10pc),Home & Kitchen,Stream A,34.21,34.21,2026-10-15,West,Valid
+REC-221,PRD-207,Countertop High-Speed Blender,Home & Kitchen,Stream A,149.24,149.24,2026-10-17,East,Valid
+REC-222,PRD-208,Bamboo Cutting Board Set,Home & Kitchen,Stream B,28.51,24.90,2026-11-01,West,Valid
+REC-223,PRD-209,Vacuum Insulated Travel Flask,Home & Kitchen,Stream B,27.24,28.47,2026-10-08,South,Valid
+REC-224,PRD-210,Programmable Drip Coffee Maker,Home & Kitchen,Stream B,76.94,86.49,2026-10-30,East,Valid
+REC-225,PRD-301,Ergonomic Mesh Desk Chair,Office Supplies,Stream B,249.31,278.40,2026-10-17,North,Valid
+REC-226,PRD-302,Anti-Fatigue Standing Mat,Office Supplies,Stream A,49.92,46.79,2026-11-07,West,Valid
+REC-227,PRD-303,A4 Copy Paper Case (5 Reams),Office Supplies,Stream C,38.07,39.03,2026-10-04,West,Valid
+REC-228,PRD-304,Gel Ink Pen Pack (12ct),Office Supplies,Stream C,14.57,13.92,2026-10-01,North,Valid
+REC-229,PRD-305,Dual Monitor Desk Mount,Office Supplies,Stream B,65.54,73.14,2026-11-01,South,Valid
+REC-230,PRD-306,Magnetic Whiteboard 36x24,Office Supplies,Stream A,52.38,49.00,2026-11-14,East,Valid
+REC-231,PRD-307,Desktop Mesh File Organizer,Office Supplies,Stream B,21.89,24.27,2026-11-10,North,Valid
+REC-232,PRD-308,Thermal Label Maker,Office Supplies,Stream C,45.21,42.41,2026-11-06,West,Valid
+REC-233,PRD-309,Heavy-Duty Office Stapler,Office Supplies,Stream A,19.99,18.99,2026-10-29,North,Valid
+REC-234,PRD-310,Hardcover Ruled Notebook A5,Office Supplies,Stream B,15.67,17.39,2026-10-02,South,Valid
+REC-235,PRD-401,Lightweight Running Sneakers,Apparel & Footwear,Stream A,87.14,96.80,2026-11-12,South,Valid
+REC-236,PRD-402,Combed Cotton Crew T-Shirt,Apparel & Footwear,Stream B,20.00,17.00,2026-11-01,South,Valid
+REC-237,PRD-403,Waterproof Hooded Rain Jacket,Apparel & Footwear,Stream A,95.89,95.89,2026-10-15,East,Valid
+REC-238,PRD-404,Stretch Denim Work Jeans,Apparel & Footwear,Stream A,64.57,62.92,2026-10-29,North,Valid
+REC-239,PRD-405,Merino Wool Hiking Socks (3pk),Apparel & Footwear,Stream C,26.64,25.66,2026-10-30,East,Valid
+REC-240,PRD-406,Fleece Full-Zip Hoodie,Apparel & Footwear,Stream A,51.60,54.76,2026-10-21,East,Valid
+REC-241,PRD-407,Heavy Canvas Utility Tote,Apparel & Footwear,Stream C,32.19,32.19,2026-10-01,South,Valid
+REC-242,PRD-408,Quick-Dry Training Shorts,Apparel & Footwear,Stream C,33.08,35.44,2026-10-21,South,Valid
+REC-243,PRD-409,Full-Grain Leather Belt,Apparel & Footwear,Stream C,39.86,42.45,2026-10-23,West,Valid
+REC-244,PRD-410,Twill Structured Baseball Cap,Apparel & Footwear,Stream C,18.72,19.45,2026-10-01,West,Valid
+REC-245,PRD-501,Non-Slip Yoga Mat 6mm,Sports & Outdoors,Stream A,32.04,33.12,2026-10-16,West,Valid
+REC-246,PRD-502,Adjustable Dumbbell Pair (25lb),Sports & Outdoors,Stream B,131.69,147.62,2026-10-21,East,Valid
+REC-247,PRD-503,Wide-Mouth Hydration Bottle 32oz,Sports & Outdoors,Stream C,25.12,26.71,2026-11-06,West,Valid
+REC-248,PRD-504,Rechargeable LED Camping Lantern,Sports & Outdoors,Stream C,37.34,40.65,2026-10-30,South,Valid
+REC-249,PRD-505,Fabric Resistance Bands (5pc),Sports & Outdoors,Stream A,24.20,26.55,2026-11-08,South,Valid
+REC-250,PRD-506,Carbon Trekking Poles (Pair),Sports & Outdoors,Stream C,77.56,73.10,2026-10-29,East,Valid
+REC-251,PRD-507,High-Density Foam Roller 18-Inch,Sports & Outdoors,Stream B,24.90,23.36,2026-11-02,North,Valid
+REC-252,PRD-508,Ventilated Adult Bike Helmet,Sports & Outdoors,Stream C,61.29,-18.50,2026-10-11,West,Invalid Price
+REC-253,PRD-509,Water-Resistant Daypack 25L,Sports & Outdoors,Stream C,69.52,71.90,2026-10-14,North,Valid
+REC-254,PRD-510,Weighted Speed Jump Rope,Sports & Outdoors,Stream C,18.21,17.26,2026-11-12,South,Valid
+REC-255,PRD-101,Wireless Optical Mouse,Electronics,Stream C,25.63,26.73,2026-11-01,East,Valid
+REC-256,PRD-102,USB-C Multiport Hub,Electronics,Stream B,39.79,39.79,2026-10-01,North,Valid
+REC-257,PRD-103,Bluetooth Portable Speaker,Electronics,Stream B,57.17,64.50,2026-10-12,East,Valid
+REC-258,PRD-104,Mechanical Keyboard TKL,Electronics,Stream B,93.61,97.72,2026-10-27,South,Valid
+REC-259,PRD-105,27-Inch 4K IPS Monitor,Electronics,Stream B,270.80,270.80,2026-10-13,West,Valid
+REC-260,PRD-106,Noise-Canceling Headphones,Electronics,Stream B,178.94,189.49,2026-10-25,East,Valid
+REC-261,PRD-107,Portable SSD 1TB,Electronics,Stream B,95.59,105.55,2026-10-13,East,Valid
+REC-262,PRD-108,Full HD 1080p Webcam,Electronics,Stream A,49.57,51.11,2026-10-16,South,Valid
+REC-263,PRD-109,LED Smart Desk Lamp,Electronics,Stream A,35.57,40.21,2026-10-18,East,Valid
+REC-264,PRD-107,Portable SSD 1TB,Electronics,Stream A,95.00,142.50,2026-11-11,North,Valid
+REC-265,PRD-110,Power Bank 20000mAh,Electronics,Stream A,44.23,44.23,2026-10-13,South,Valid
+REC-266,PRD-201,Stainless Electric Kettle,Home & Kitchen,Stream C,40.75,40.75,2026-11-07,West,Valid
+REC-267,PRD-202,Digital Air Fryer 4L,Home & Kitchen,Stream B,99.33,93.92,2026-11-07,East,Valid
+REC-268,PRD-203,Ceramic Coffee Mug Set (4pc),Home & Kitchen,Stream B,28.85,30.92,2026-11-07,North,Valid
+REC-269,PRD-204,8-Inch Chef Knife,Home & Kitchen,Stream B,53.63,53.63,2026-10-15,South,Valid
+REC-270,PRD-205,Cast Iron Skillet 12-Inch,Home & Kitchen,Stream A,46.51,45.56,2026-10-17,North,Valid
+REC-271,PRD-206,Glass Meal Prep Containers (10pc),Home & Kitchen,Stream A,35.86,39.22,2026-10-06,North,Valid
+REC-272,PRD-207,Countertop High-Speed Blender,Home & Kitchen,Stream B,149.31,149.31,2026-10-04,South,Valid
+REC-273,PRD-208,Bamboo Cutting Board Set,Home & Kitchen,Stream C,28.84,28.84,2026-10-17,South,Valid
+REC-274,PRD-209,Vacuum Insulated Travel Flask,Home & Kitchen,Stream C,25.50,25.50,2026-11-12,South,Valid
+REC-275,PRD-210,Programmable Drip Coffee Maker,Home & Kitchen,Stream C,77.46,83.50,2026-10-15,East,Valid
+REC-276,PRD-501,Non-Slip Yoga Mat 6mm,Sports & Outdoors,Stream B,32.00,33.60,2026-10-26,West,Valid
+REC-277,PRD-302,Anti-Fatigue Standing Mat,Office Supplies,Stream A,48.91,44.07,2026-11-05,West,Valid
+REC-278,PRD-303,A4 Copy Paper Case (5 Reams),Office Supplies,Stream C,36.76,37.96,2026-10-20,North,Valid
+REC-279,PRD-304,Gel Ink Pen Pack (12ct),Office Supplies,Stream A,14.27,15.53,2026-10-16,East,Valid
+REC-280,PRD-305,Dual Monitor Desk Mount,Office Supplies,Stream C,68.79,71.62,2026-11-08,East,Valid
+REC-281,PRD-306,Magnetic Whiteboard 36x24,Office Supplies,Stream B,53.20,47.74,2026-10-30,South,Valid
+REC-282,PRD-307,Desktop Mesh File Organizer,Office Supplies,Stream C,21.21,21.21,2026-11-04,East,Valid
+REC-283,PRD-308,Thermal Label Maker,Office Supplies,Stream A,45.16,48.88,2026-11-09,South,Valid
+REC-284,PRD-309,Heavy-Duty Office Stapler,Office Supplies,Stream C,20.16,21.08,2026-10-12,South,Valid
+REC-285,PRD-310,Hardcover Ruled Notebook A5,Office Supplies,Stream A,16.51,15.73,2026-10-15,West,Valid
+REC-286,PRD-401,Lightweight Running Sneakers,Apparel & Footwear,Stream B,87.96,87.96,2026-10-20,South,Valid
+REC-287,PRD-402,Combed Cotton Crew T-Shirt,Apparel & Footwear,Stream B,21.69,24.76,2026-10-03,South,Valid
+REC-288,PRD-403,Waterproof Hooded Rain Jacket,Apparel & Footwear,Stream A,98.26,103.90,2026-10-22,West,Valid
+REC-289,PRD-404,Stretch Denim Work Jeans,Apparel & Footwear,Stream C,64.41,70.11,2026-10-26,South,Valid
+REC-290,PRD-405,Merino Wool Hiking Socks (3pk),Apparel & Footwear,Stream B,25.70,25.70,2026-10-09,East,Valid
+REC-291,PRD-406,Fleece Full-Zip Hoodie,Apparel & Footwear,Stream C,52.65,57.17,2026-10-29,West,Valid
+REC-292,PRD-407,Heavy Canvas Utility Tote,Apparel & Footwear,Stream C,31.63,31.63,2026-10-14,West,Valid
+REC-293,PRD-408,Quick-Dry Training Shorts,Apparel & Footwear,Stream A,32.53,36.52,2026-10-20,South,Valid
+REC-294,PRD-409,Full-Grain Leather Belt,Apparel & Footwear,Stream A,39.57,40.77,2026-11-08,South,Valid
+REC-295,PRD-410,Twill Structured Baseball Cap,Apparel & Footwear,Stream A,19.55,17.95,2026-10-05,West,Valid
+REC-296,PRD-501,Non-Slip Yoga Mat 6mm,Sports & Outdoors,Stream C,31.62,31.62,2026-10-07,East,Valid
